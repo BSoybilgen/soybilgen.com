@@ -1,6 +1,48 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "posts": [
+    {
+      "id": "2126742016289866023",
+      "createdAt": "2026-11-28T18:16:24Z",
+      "text": "Gelelim bütçeye. Eylül-Kasım 2026'da kararı alınan, bütçesi TL olarak ilan edilen ve hâlâ süren 35 programa baktım. Kararın üzerinden ortalama 28 işlem günü geçmiş.\n\nTipik programda ilan edilen bütçenin yaklaşık %8'i kullanılmış; 35 programın 21'inde bu oran %10'un altında. Ama bu erken bir fotoğraf: programların ilan edilen süresi 3 ay ile 3 yıl arasında.\n\nİki örnek daha: Efor 18 Kasım'da 2 milyar TL'lik program açıkladı, yaklaşık 10 milyon TL'lik alım yaptı ve 27 Kasım'da programı sonlandırdı; gerekçe olarak ortağı Efor Holding'in alımlarının sürmesini gösterdi. ATP ise 100 milyon TL'lik bütçesinin tamamını bir buçuk yılda kullandı.",
+      "url": "https://x.com/Soybilgen/status/2126742016289866023",
+      "images": [
+        {
+          "src": "/x/2126742016289866023.jpg",
+          "alt": "Chart attached to the post"
+        }
+      ],
+      "isReply": true,
+      "lang": "tr"
+    },
+    {
+      "id": "2126741895976022117",
+      "createdAt": "2026-11-28T18:15:55Z",
+      "text": "Peki şirket gerçekten yüklü alım yaptığında ne oluyor?\n\nŞirketin tek günde, hissenin olağan günlük işlem hacminin en az dörtte biri kadar alım yaptığı günlere baktım: Ocak 2024-Kasım 2026 arasında, çok sığ hisseler dışında 161 örnek.\n\nErtesi gün tipik hisse BIST 100'ün 0,7 puan üzerinde. 20 işlem günü sonra fark 0,8 puan (20 günü dolan 142 örnekte); bu kadarı tesadüf de olabilir. Yani büyük alımdan sonra da hisse endeksten pek ayrışmıyor.",
+      "url": "https://x.com/Soybilgen/status/2126741895976022117",
+      "images": [
+        {
+          "src": "/x/2126741895976022117.jpg",
+          "alt": "Chart attached to the post"
+        }
+      ],
+      "isReply": true,
+      "lang": "tr"
+    },
+    {
+      "id": "2126741461232472149",
+      "createdAt": "2026-11-28T18:14:11Z",
+      "text": "Borsada yatırımcılar son zamanlarda yine şirketlerden geri alım programı açıklaması bekliyor. Bu şekilde çok mesaj görüyorum.\n\nBen de merak ettim: Program açıklanınca hisse gerçekten endeksten iyi gidiyor mu? Şirketler ilan ettikleri bütçenin ne kadarını kullanıyor?\n\nVerilere baktım, anlatayım.",
+      "url": "https://x.com/Soybilgen/status/2126741461232472149",
+      "images": [
+        {
+          "src": "/x/2126741461232472149.jpg",
+          "alt": "Chart attached to the post"
+        }
+      ],
+      "isReply": false,
+      "lang": "tr"
+    },
     {
       "id": "2126403217093214570",
       "createdAt": "2026-11-27T19:50:08Z",
@@ -337,43 +379,6 @@
         }
       ],
       "isReply": true,
-      "lang": "tr"
-    },
-    {
-      "id": "1245241750681276417",
-      "createdAt": "2020-04-01T06:49:03Z",
-      "text": "Koronovirüs zamanı zihni sinir projelerimden Turkish Lira Emerging Markets Currency Indices. Günlük güncellenecek bu endekslerde Türk Lirasının 14 gelişmekte ülke para birimine göre değeri ölçülüyor. https://rpubs.com/soybilgen/TRYCI",
-      "url": "https://x.com/Soybilgen/status/1245241750681276417",
-      "images": [
-        {
-          "src": "/x/1245241750681276417.jpg",
-          "alt": "Chart attached to the post"
-        }
-      ],
-      "isReply": false,
-      "lang": "tr"
-    },
-    {
-      "id": "1221411296219926528",
-      "createdAt": "2020-01-26T12:35:20Z",
-      "text": "15dk'mı aldı ama yapmış oldum:",
-      "url": "https://x.com/Soybilgen/status/1221411296219926528",
-      "images": [
-        {
-          "src": "/x/1221411296219926528.jpg",
-          "alt": "Chart attached to the post"
-        }
-      ],
-      "isReply": true,
-      "lang": "tr"
-    },
-    {
-      "id": "1221405302723108867",
-      "createdAt": "2020-01-26T12:11:31Z",
-      "text": "TÜİK niye bölgere göre enflasyonu yıllar bazında tek bir tablo halinde vermiyor da biz her bir haber bülteninden tek tek çekmek zorunda kalıyoruz? Böyle bir tablo varsa bana linkini atabilir misiniz?",
-      "url": "https://x.com/Soybilgen/status/1221405302723108867",
-      "images": [],
-      "isReply": false,
       "lang": "tr"
     }
   ]
