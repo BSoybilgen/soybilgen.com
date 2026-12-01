@@ -1,6 +1,20 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-01",
   "posts": [
+    {
+      "id": "2127341977888870576",
+      "createdAt": "2026-11-30T10:00:26Z",
+      "text": "Ben de bir hissenin MSCI Türkiye ana endeksinden çıkarılmasının etkisine baktım. 2016'dan bu yana endeksten çıkan 26 hissenin 13'ü, değişikliğin yürürlüğe girdiği günün kapanışında BIST 100'ün gerisinde kaldı. Sonraki 20 işlem gününde ise 26 hissenin 17'si BIST 100'ün gerisinde kaldı.",
+      "url": "https://x.com/Soybilgen/status/2127341977888870576",
+      "images": [
+        {
+          "src": "/x/2127341977888870576.jpg",
+          "alt": "Chart attached to the post"
+        }
+      ],
+      "isReply": true,
+      "lang": "tr"
+    },
     {
       "id": "2126742016289866023",
       "createdAt": "2026-11-28T18:16:24Z",
@@ -361,20 +375,6 @@
       "images": [
         {
           "src": "/x/1245275991213293568.jpg",
-          "alt": "Chart attached to the post"
-        }
-      ],
-      "isReply": true,
-      "lang": "tr"
-    },
-    {
-      "id": "1245242157268635649",
-      "createdAt": "2020-04-01T06:50:40Z",
-      "text": "Endekslerin iki versiyonunu hesaplıyorum, iki para birimi arasındaki faiz farkını dahil eden versiyonu ve sadece nominal kurlardan hesaplanan versiyonu.",
-      "url": "https://x.com/Soybilgen/status/1245242157268635649",
-      "images": [
-        {
-          "src": "/x/1245242157268635649.jpg",
           "alt": "Chart attached to the post"
         }
       ],
