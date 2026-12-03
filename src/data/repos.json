@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-03",
   "repos": [
     {
       "name": "ai-demand-occupational-adjustment",
@@ -39,6 +39,15 @@
       "name": "soybilgen.com",
       "url": "https://github.com/BSoybilgen/soybilgen.com",
       "language": "Astro",
+      "stars": 0,
+      "summary": "",
+      "snippet": "",
+      "tags": []
+    },
+    {
+      "name": "ares-rail",
+      "url": "https://github.com/BSoybilgen/ares-rail",
+      "language": "JavaScript",
       "stars": 0,
       "summary": "",
       "snippet": "",

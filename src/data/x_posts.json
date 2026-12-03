@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "posts": [
+    {
+      "id": "2128163733411172778",
+      "createdAt": "2026-12-02T16:25:48Z",
+      "text": "1/8 🧵\n\nBugün Marty Cagan'ın şu iki yazısını okuyordum ve oldukça ilginç buldum:\n\nhttps://t.co/bN5GEMjUFr\n\nhttps://t.co/whwJ2N6mHW\n\nÖzetlemek gerekirse Marty Cagan şunu söylüyor: Yapay zekâ, sadece yazılım geliştirme süreçlerini değil, teknoloji şirketlerinin organizasyon yapısını da kökten değiştirecek. Bugün 8 kişiden oluşan tipik bir ürün ekibi, gelecekte 3 kişiden oluşabilir.",
+      "url": "https://x.com/Soybilgen/status/2128163733411172778",
+      "images": [
+        {
+          "src": "/x/2128163733411172778.jpg",
+          "alt": "Chart attached to the post"
+        }
+      ],
+      "isReply": false,
+      "lang": "tr"
+    },
     {
       "id": "2127341977888870576",
       "createdAt": "2026-11-30T10:00:26Z",
@@ -361,20 +375,6 @@
       "images": [
         {
           "src": "/x/1245279692002918406.jpg",
-          "alt": "Chart attached to the post"
-        }
-      ],
-      "isReply": true,
-      "lang": "tr"
-    },
-    {
-      "id": "1245275991213293568",
-      "createdAt": "2020-04-01T09:05:07Z",
-      "text": "Aylık zincirlenmiş olarak hesaplanıyor endeksler. Daha Beta versiyonundayım, faiz düzeltmeli versiyonunu biraz daha geliştireceğim. TÜFE-Gelişmekte Olan Ülkeler Bazlı Reel Efektif Döviz Kuru ile endekslerin ilişkisi şu şekilde:",
-      "url": "https://x.com/Soybilgen/status/1245275991213293568",
-      "images": [
-        {
-          "src": "/x/1245275991213293568.jpg",
           "alt": "Chart attached to the post"
         }
       ],
