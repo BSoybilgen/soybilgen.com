@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "repos": [
     {
       "name": "ai-demand-occupational-adjustment",
@@ -47,7 +47,7 @@
     {
       "name": "ares-rail",
       "url": "https://github.com/BSoybilgen/ares-rail",
-      "language": "JavaScript",
+      "language": "Python",
       "stars": 0,
       "summary": "",
       "snippet": "",
