@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "repos": [
     {
       "name": "ai-demand-occupational-adjustment",
@@ -25,29 +25,9 @@
       ]
     },
     {
-      "name": "CEFIS-Food-Indices",
-      "url": "https://github.com/BSoybilgen/CEFIS-Food-Indices",
-      "language": "Python",
-      "stars": 1,
-      "summary": "Daily food price indices for Turkey, built from five online retail chains across 131 TurkStat subcategories. The method is in the Journal of Business Cycle Research paper.",
-      "snippet": "base: Jan 2020 = 100",
-      "tags": [
-        "Data"
-      ]
-    },
-    {
       "name": "soybilgen.com",
       "url": "https://github.com/BSoybilgen/soybilgen.com",
       "language": "Astro",
-      "stars": 0,
-      "summary": "",
-      "snippet": "",
-      "tags": []
-    },
-    {
-      "name": "ares-rail",
-      "url": "https://github.com/BSoybilgen/ares-rail",
-      "language": "Python",
       "stars": 0,
       "summary": "",
       "snippet": "",
